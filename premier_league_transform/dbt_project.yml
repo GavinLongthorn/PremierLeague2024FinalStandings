@@ -1,0 +1,9 @@
+name: 'premier_league_transform'
+version: '1.0.0'
+profile: 'premier_league_transform'
+
+model-paths: ["models"]
+
+models:
+  premier_league_transform:
+    +materialized: table

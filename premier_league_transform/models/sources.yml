@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: my_source
+    database: airflow
+    schema: public
+    tables:
+      - name: stg_pl_standings

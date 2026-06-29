@@ -1,0 +1,11 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: my-dev-postgres
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+    restart: always

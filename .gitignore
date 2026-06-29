@@ -1,0 +1,11 @@
+# Airflow system files
+logs/
+plugins/
+*.db
+*.pid
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment secrets
+.env

@@ -1,0 +1,1 @@
+{"_invocation_id": "43f17744-c1eb-421c-af28-ad8c6267ac3e", "linked": {"0": {"name": "source.premier_league_transform.my_source.stg_pl_standings", "type": "source", "succ": [1]}, "1": {"name": "model.premier_league_transform.stg_pl_standings", "type": "model"}}}
